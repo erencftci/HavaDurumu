@@ -1,0 +1,69 @@
+# Root .gitignore: Node.js (notification service) + Flutter (mobile)
+
+# --- Common ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local env/config (keep .env.example committed)
+.env
+.env.*
+
+# Firebase service account (do not commit real keys)
+wheater-notification/service-account-key.json
+
+# --- Flutter / Dart ---
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.metadata
+**/pubspec.lock
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/App.framework/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/GeneratedPluginRegistrant.*
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Runner.xcworkspace/
+
+# Xcode user data
+**/*.xcuserstate
+**/*.xcuserdata/
+
+# Android
+**/android/.gradle/
+**/android/.idea/
+**/android/local.properties
+**/android/app/**/intermediates/
+**/android/app/**/generated/
+**/android/app/**/outputs/
+**/android/gradle/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle-wrapper.jar
+**/android/gradle-wrapper.properties
+
+# Web build
+**/web/.dart_tool/
+
+# --- Project-specific keeps ---
+# Keep Firebase client configs tracked (needed for builds). If you prefer to hide,
+# comment these lines and commit placeholders instead.
+!weather_homework/weather_homework/android/app/google-services.json
+!weather_homework/weather_homework/ios/Runner/GoogleService-Info.plist
+
+

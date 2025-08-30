@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "966785759333",
+    "project_id": "weather-homework-c5ed7",
+    "storage_bucket": "weather-homework-c5ed7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966785759333:android:16054261f3093d655c6e8c",
+        "android_client_info": {
+          "package_name": "com.example.weather_homework"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "Your Firebase API Key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
